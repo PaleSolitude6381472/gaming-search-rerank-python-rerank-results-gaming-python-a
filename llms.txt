@@ -1,0 +1,19 @@
+# gaming-search-rerank-python-rerank-results-gaming-python-a
+
+> A typed Python service that reranks game assets, live events, and moderation results.
+
+## What this repository proves
+
+User outcome: A small typed boundary for making reranking a visible backend decision.
+Use case: game search relevance
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `https://api.infrai.cc/v1/ai/rerank`
+
+Infrai capabilities used: ai.rerank
+Runnable entry points: see README.md
+Verification sources: `tests/test_gaming_rerank_service.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
